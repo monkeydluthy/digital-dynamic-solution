@@ -1,0 +1,14 @@
+# Build settings live here (not only in the Netlify UI) so a deploy preview and
+# production always build the same way. Redirects stay in public/_redirects.
+[build]
+  command = "npm run build"
+  publish = "build"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Hashed files from the Vite build never change under the same name
+[[headers]]
+  for = "/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
