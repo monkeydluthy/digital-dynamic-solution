@@ -40,6 +40,18 @@ const CASE_STUDY_TITLES = {
     'DDS – Lyfestyle Tattoos | Tampa Bay Digital Marketing Case Study',
 };
 
+// One description per case study, each from facts stated on that page.
+const CASE_STUDY_DESCRIPTIONS = {
+  'signature-tree':
+    'How Signature Tree & Home in Tampa Bay gained 100+ new customers and 48 new Google reviews from social media management by DDS.',
+  'ma-stump-grinding':
+    'How M&A Stump Grinding in Thonotosassa, FL earned 39 Google reviews in 6 months on a brand-new Google Business Profile set up by DDS.',
+  'all-structure':
+    'How DDS built All Structure Maintenance, a Meriden, CT general contractor, a custom lead-generation website with full conversion tracking.',
+  lyfestyle:
+    'How Lyfestyle Tattoos in Tampa Bay grew from 0 to 2,100 followers with a custom website and social media built from scratch by DDS.',
+};
+
 const PAGE_META = [
   {
     path: '/',
@@ -208,6 +220,7 @@ function basePageMeta(pathname) {
         CASE_STUDY_TITLES[slug] ||
         'DDS – Tampa Bay Digital Marketing Case Study',
       description:
+        CASE_STUDY_DESCRIPTIONS[slug] ||
         'A Tampa Bay digital marketing case study from Digital Dynamic Solution — results for a local service business.',
       canonical: `${SITE_ORIGIN}/case-studies/${slug}`,
     };
