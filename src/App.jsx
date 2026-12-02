@@ -29,6 +29,7 @@ import Nexus from './pages/Nexus';
 import NightSync from './pages/NightSync';
 import Pricing from './pages/Pricing';
 import PricingTier from './pages/PricingTier';
+import NotFound from './pages/NotFound';
 
 function App() {
   return (
@@ -80,6 +81,9 @@ function App() {
           <Route path="/website-maintenance" element={<WebsiteMaintenance />} />
           <Route path="/sm-maintenance" element={<SocialMediaMaintenance />} />
           <Route path="/content-creation" element={<ContentCreation />} />
+
+          {/* Anything else: the server sends these with a 404 status */}
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
       <Footer />

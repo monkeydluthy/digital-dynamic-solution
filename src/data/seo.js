@@ -26,6 +26,8 @@ export const OG_IMAGE = `${SITE_ORIGIN}/icons/og-image.png`;
 export const DEFAULT_TITLE =
   'DDS – Tampa Bay Digital Marketing for Local Service Businesses';
 
+export const NOT_FOUND_TITLE = 'Page Not Found | DDS';
+
 export const DEFAULT_DESCRIPTION =
   'Tampa Bay digital marketing for local service businesses — social media, web design, SEO, and custom software. Month-to-month, with tracked results.';
 
@@ -257,8 +259,9 @@ function basePageMeta(pathname) {
     };
   }
 
+  // No page at this address (src/pages/NotFound.jsx)
   return {
-    title: DEFAULT_TITLE,
+    title: NOT_FOUND_TITLE,
     description: DEFAULT_DESCRIPTION,
     canonical: `${SITE_ORIGIN}${pathname}`,
   };
