@@ -92,9 +92,9 @@ function Consulting() {
             description: 'Audience and reviews that pair with a custom tool.',
           },
           {
-            title: 'Content Creation',
-            to: '/content-creation',
-            description: 'Copy and creative for the product, site, and social.',
+            title: 'Search Engine Optimization',
+            to: '/services/seo',
+            description: 'Local search that brings people to the product and site.',
           },
         ]}
       />

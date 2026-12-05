@@ -106,12 +106,6 @@ const PAGE_META = [
     description: WEB_DESIGN_DESCRIPTION,
   },
   {
-    path: '/internet-marketing',
-    title: 'DDS – Tampa Bay Internet Marketing for Local Service Businesses',
-    description:
-      'Internet marketing for Tampa Bay local service businesses — campaigns, tracking, and ROI focused on booked work.',
-  },
-  {
     path: '/consulting',
     title: 'DDS – Tampa Bay Custom App Development for Local Service Businesses',
     description:
@@ -148,28 +142,10 @@ const PAGE_META = [
     description: GBP_DESCRIPTION,
   },
   {
-    path: '/logo-design',
-    title: 'DDS – Tampa Bay Logo Design for Local Service Businesses',
-    description:
-      'Logo and brand identity design for Tampa Bay local service businesses.',
-  },
-  {
     path: '/website-maintenance',
     title: 'DDS – Tampa Bay Website Maintenance for Local Service Businesses',
     description:
       'Website monitoring, updates, backups, and support for Tampa Bay local service businesses.',
-  },
-  {
-    path: '/sm-maintenance',
-    title: 'DDS – Tampa Bay Social Media Maintenance for Local Service Businesses',
-    description:
-      'Ongoing social media management for Tampa Bay local service businesses — consistent posting, reviews, and reporting.',
-  },
-  {
-    path: '/content-creation',
-    title: 'DDS – Tampa Bay Content Creation for Local Service Businesses',
-    description:
-      'Content creation for Tampa Bay local service businesses — writing and creative that supports bookings and local SEO.',
   },
   {
     path: '/nexus',

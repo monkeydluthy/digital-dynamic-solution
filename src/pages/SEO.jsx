@@ -358,10 +358,10 @@ function SEO() {
               'A site built to rank locally and turn searches into calls.',
           },
           {
-            title: 'Content Creation',
-            to: '/content-creation',
+            title: 'Google Business Profile',
+            to: '/services/google-business-profile',
             description:
-              'Pages and posts that support rankings and stay useful.',
+              'The listing that puts you in the map results next to your site.',
           },
           {
             title: 'Social Media Management',
