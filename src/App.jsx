@@ -15,15 +15,11 @@ import Contact from './pages/Contact';
 
 // Service Pages
 import WebDesign from './pages/WebDesign';
-import InternetMarketing from './pages/InternetMarketing';
 import Consulting from './pages/Consulting';
 import SocialMedia from './pages/SocialMedia';
 import SEO from './pages/SEO';
 import GoogleBusinessProfile from './pages/GoogleBusinessProfile';
-import LogoDesign from './pages/LogoDesign';
 import WebsiteMaintenance from './pages/WebsiteMaintenance';
-import SocialMediaMaintenance from './pages/SocialMediaMaintenance';
-import ContentCreation from './pages/ContentCreation';
 import CaseStudy from './pages/CaseStudy';
 import Nexus from './pages/Nexus';
 import NightSync from './pages/NightSync';
@@ -61,7 +57,10 @@ function App() {
             path="/web-design-seo"
             element={<Navigate to="/services/web-design" replace />}
           />
-          <Route path="/internet-marketing" element={<InternetMarketing />} />
+          <Route
+            path="/internet-marketing"
+            element={<Navigate to="/services/seo" replace />}
+          />
           <Route
             path="/consulting"
             element={<Navigate to="/app-development" replace />}
@@ -77,10 +76,19 @@ function App() {
             path="/seo"
             element={<Navigate to="/services/seo" replace />}
           />
-          <Route path="/logo-design" element={<LogoDesign />} />
+          <Route
+            path="/logo-design"
+            element={<Navigate to="/services/web-design" replace />}
+          />
           <Route path="/website-maintenance" element={<WebsiteMaintenance />} />
-          <Route path="/sm-maintenance" element={<SocialMediaMaintenance />} />
-          <Route path="/content-creation" element={<ContentCreation />} />
+          <Route
+            path="/sm-maintenance"
+            element={<Navigate to="/social-media" replace />}
+          />
+          <Route
+            path="/content-creation"
+            element={<Navigate to="/social-media" replace />}
+          />
 
           {/* Anything else: the server sends these with a 404 status */}
           <Route path="*" element={<NotFound />} />

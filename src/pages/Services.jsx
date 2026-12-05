@@ -24,8 +24,6 @@ const coreServices = [
     link: '/social-media',
     subItems: [
       { title: 'Social Media Integration', link: '/social-media' },
-      { title: 'Social Media Maintenance', link: '/sm-maintenance' },
-      { title: 'Content Creation', link: '/content-creation' },
     ],
   },
   {
@@ -41,9 +39,7 @@ const coreServices = [
         title: 'Google Business Profile Optimization',
         link: '/services/google-business-profile',
       },
-      { title: 'Customized Logo Design', link: '/logo-design' },
       { title: 'Website Maintenance', link: '/website-maintenance' },
-      { title: 'Internet Marketing', link: '/internet-marketing' },
     ],
   },
   {
