@@ -173,7 +173,7 @@ function About() {
                   {
                     title: 'Proven client wins',
                     description:
-                      'From 0→2,100 followers to 39 Google reviews in 5 months — real outcomes.',
+                      'From 0→2,100 followers to 57 Google reviews on a brand-new profile — real outcomes.',
                   },
                   {
                     title: 'Three clear core lines',

@@ -63,7 +63,7 @@ const proof = [
   {
     title: 'M&A Stump Grinding',
     description:
-      '39 Google reviews in 6 months on a brand-new profile. Mobile load time (LCP) about 55s to 3.4s after image compression plus robots.txt and sitemap fixes. PageSpeed SEO score 83 to 92.',
+      '57 Google reviews on a brand-new profile. Mobile load time (LCP) about 55s to 3.4s after image compression plus robots.txt and sitemap fixes. PageSpeed SEO score 83 to 92.',
     to: '/case-studies/ma-stump-grinding',
     image: mnaStumpLogo,
     imageWidth: 407,

@@ -34,7 +34,7 @@ export const PRICING_CONTENT = {
       'Week 1: content calendar planned and approved. Weeks 2–4: posts go out on schedule and your Google profile stays fresh. End of month: your report lands.',
     proof: {
       type: 'clients',
-      body: 'Lyfestyle Tattoos started from zero and grew to 2,100 followers on a single channel. Our Google Business work helped M&A Stump Grinding earn 39 Google reviews on a brand-new profile.',
+      body: 'Lyfestyle Tattoos started from zero and grew to 2,100 followers on a single channel. Our Google Business work helped M&A Stump Grinding earn 57 Google reviews on a brand-new profile.',
       links: [
         { label: 'Lyfestyle Tattoos case study', to: '/case-studies/lyfestyle' },
         {

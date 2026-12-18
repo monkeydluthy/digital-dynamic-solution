@@ -164,7 +164,7 @@ function GoogleBusinessProfile() {
                 M&amp;A Stump Grinding
               </h3>
               <p className="text-body leading-relaxed">
-                39 Google reviews in 6 months on a brand-new profile
+                57 Google reviews on a brand-new profile
               </p>
               <span className="inline-block text-primary-600 font-semibold text-sm mt-4">
                 Read the case study →

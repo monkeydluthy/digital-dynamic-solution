@@ -47,7 +47,7 @@ const CASE_STUDY_DESCRIPTIONS = {
   'signature-tree':
     'How Signature Tree & Home in Tampa Bay gained 100+ new customers and 48 new Google reviews from social media management by DDS.',
   'ma-stump-grinding':
-    'How M&A Stump Grinding in Thonotosassa, FL earned 39 Google reviews in 6 months on a brand-new Google Business Profile set up by DDS.',
+    'How M&A Stump Grinding in Thonotosassa, FL earned 57 Google reviews and a first-place map pack ranking on a brand-new Google Business Profile set up by DDS.',
   'all-structure':
     'How DDS built All Structure Maintenance, a Meriden, CT general contractor, a custom lead-generation website with full conversion tracking.',
   lyfestyle:
