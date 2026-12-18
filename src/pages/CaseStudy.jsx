@@ -36,7 +36,7 @@ const CASE_STUDIES = {
     servicePath: '/social-media',
     logo: mnaStumpLogo,
     site: 'https://mnastumpgrinding.com/',
-    headlineResult: '39 Google reviews in 6 months',
+    headlineResult: '57 Google reviews on a brand-new profile',
     context:
       'A local stump-grinding operator with no Google presence — invisible in local search and Maps, with no reviews to earn trust from nearby homeowners.',
     seoPath: '/services/seo',
@@ -47,10 +47,10 @@ const CASE_STUDIES = {
       'Compressed images and added robots.txt and a sitemap so Google can crawl the site.',
     ],
     results: [
-      '39 Google reviews in 6 months on a brand-new profile',
-      'More than one new review per week on average',
-      '80 profile views in a recent single week across Search & Maps',
-      'Actively surfacing when homeowners search locally',
+      '57 Google reviews on a profile that started with none (as of Dec 18, 2026)',
+      'Ranked first in the map pack for “stump grinding thonotosassa” (confirmed Oct 20, 2026)',
+      'Website visits from search and the profile up from 45 to 68 between September and October 2026',
+      'First confirmed online job: a homeowner who found M&A through Google search (Nov 18, 2026)',
       'Mobile load time (LCP) about 55s to 3.4s after image compression plus robots.txt and sitemap fixes',
       'PageSpeed SEO score 83 to 92',
     ],

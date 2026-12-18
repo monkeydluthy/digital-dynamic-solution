@@ -108,7 +108,7 @@ const caseStudies = [
     title: 'M&A Stump Grinding',
     industry: 'Stump grinding',
     result:
-      '39 Google reviews earned on a brand-new Google Business Profile.',
+      '57 Google reviews earned on a brand-new Google Business Profile.',
     to: '/case-studies/ma-stump-grinding',
     logo: mnaStumpLogo,
     logoWidth: 407,

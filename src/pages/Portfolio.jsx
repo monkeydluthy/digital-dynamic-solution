@@ -154,7 +154,7 @@ function Portfolio() {
       description:
         'Professional website and local growth for a stump grinding service company.',
       tags: ['Web Design', 'Local Business'],
-      result: '39 Google reviews in 6 months',
+      result: '57 Google reviews on a brand-new profile',
     },
     {
       title: 'All Structure Maintenance',
