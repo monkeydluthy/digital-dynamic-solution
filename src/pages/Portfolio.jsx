@@ -13,6 +13,7 @@ import nexusLogo from '../assets/images/brand/dynamic-nexus-on-black.png';
 import roofLeadIqLogo from '../assets/images/rooflead-iq-logo.png';
 import signatureTreeLogo from '../assets/images/signature-tree-logo.png';
 import dagesServicesLogo from '../assets/images/dages-services-logo.png';
+import tridentRoofingLogo from '../assets/images/trident-roofing-logo.png';
 
 const fadeInUp = {
   initial: { opacity: 0, y: 60 },
@@ -193,6 +194,14 @@ function Portfolio() {
         'Lead-generating website for a Plant City tree service — forms, job portfolio, and an owner admin with push alerts.',
       tags: ['Web Design', 'Local Business'],
       result: 'Full site live with lead capture & admin',
+    },
+    {
+      title: 'Trident Roofing',
+      image: tridentRoofingLogo,
+      link: 'https://tridentroofingfl.com',
+      description:
+        "A custom-built website for a Tampa Bay roofing company, built on our own stack (React, Supabase, Netlify). It has service pages, city pages, a project gallery, a blog, and a lead form, and the owners can update the blog and gallery themselves from an admin page. Dark design with the company's teal and orange.",
+      tags: ['Custom Build', 'Lead Generation', 'Roofing'],
     },
     {
       title: 'Dynamic Nexus',
