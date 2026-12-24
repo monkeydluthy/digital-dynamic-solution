@@ -119,8 +119,8 @@ function SEO() {
               SEO for Tampa Bay Local Service Businesses
             </h1>
             <p className="text-lg md:text-xl text-white/85 mb-8 leading-relaxed max-w-2xl mx-auto">
-              Get found in Google search and Maps when nearby customers are
-              ready to call. Technical fixes, Google Business work, and clear
+              Search engine optimization (SEO) gets you found in Google search
+              and Maps when nearby customers are ready to call. Technical fixes, Google Business work, and clear
               reporting, built for local service businesses.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
