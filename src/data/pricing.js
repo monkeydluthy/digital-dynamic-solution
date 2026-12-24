@@ -1,54 +1,113 @@
-export const TIERS = [
+// Public pricing: "from" prices by service (Anthony, Dec 23-24, 2026).
+// The Starter, Growth and Pro plans are retired; their three addresses
+// redirect to /pricing (public/_redirects). Every price and line here is one
+// he approved; change one only on his word.
+export const SERVICES = [
   {
-    slug: 'starter',
-    name: 'Starter',
-    price: 400,
-    tagline: 'Small local shops getting started online',
-    features: [
-      '1–2 platforms (Facebook, Instagram)',
-      'Content creation & scheduling',
-      'Google Business Profile management',
-      'Monthly performance report',
-    ],
-    includesPrevious: null,
-  },
-  {
-    slug: 'growth',
-    name: 'Growth',
+    slug: 'websites',
+    name: 'Websites',
     price: 750,
-    popular: true,
-    tagline: 'Growing local businesses ready to scale',
-    features: [
-      'Multi-platform (adds Google Business + more)',
-      'Local Facebook group distribution',
-      'Review-generation funnel (QR + links)',
-      'Light local SEO',
-      'Monthly analytics review',
+    from: true,
+    unit: '',
+    link: { to: '/services/web-design', text: 'How we build websites →' },
+    lines: [
+      'A mobile-first, secure website of up to 7 pages',
+      'Home, a page for each main service, your service area, About, Reviews and Contact',
+      'Click-to-call and a request-service form',
+      'Page titles and descriptions written for each page',
+      'Half to start, half at launch',
     ],
-    includesPrevious: 'Starter',
+    compactLines: [
+      'A mobile-first, secure website of up to 7 pages',
+      'Half to start, half at launch',
+    ],
   },
   {
-    slug: 'pro',
-    name: 'Pro',
-    price: 1500,
-    tagline: 'Established businesses that want the edge',
-    features: [
-      'Competitive intelligence (via Nexus)',
-      'Higher content volume & faster cadence',
-      'Priority support & strategy',
-      'Advanced monthly reporting',
+    slug: 'monthly-program',
+    name: 'Monthly Program',
+    price: 400,
+    from: true,
+    unit: '/mo',
+    popular: true,
+    groups: [
+      {
+        heading: 'Local SEO, included every month:',
+        lines: [
+          'Your Google Business Profile kept current: posts, photos and services',
+          'A reply to every Google review',
+          'Your Google and Maps rankings tracked every week for your main services',
+          'A monthly report of calls, clicks and reviews',
+        ],
+      },
+      {
+        heading: 'Plus one of these, your choice:',
+        lines: [
+          'Regular social media posts, on the platforms that work best for your market',
+          'A new service or city page on your website each month',
+          'A blog post on your website every week',
+        ],
+      },
     ],
-    includesPrevious: 'Growth',
+    notes: [
+      'The page and blog options are for websites we built.',
+      'Add a second one for $150 a month.',
+    ],
+    compactLines: [
+      'Your Google Business Profile kept current: posts, photos and services',
+      'A reply to every Google review',
+      'Your Google and Maps rankings tracked every week for your main services',
+    ],
+  },
+  {
+    slug: 'site-care',
+    name: 'Site care',
+    price: 50,
+    from: false,
+    unit: '/mo',
+    lines: [
+      'Hosting and upkeep for a website we built',
+      'Included at no charge while a Monthly Program runs',
+    ],
+  },
+  {
+    slug: 'google-ads',
+    name: 'Google Ads management',
+    price: 200,
+    from: false,
+    unit: '/mo',
+    lines: [
+      '$150 one-time setup, then $200 a month to manage up to $750 a month in ad spend',
+      'You pay Google directly for the ads',
+      'Bigger budget? Ask us for a quote.',
+    ],
+    compactLines: [
+      '$150 one-time setup, then $200 a month to manage up to $750 a month in ad spend',
+      'You pay Google directly for the ads',
+    ],
   },
 ];
 
-export const SETUP_FEE = { min: 300, max: 500 };
+export const MONTHLY_PROGRAM = SERVICES.find(
+  (service) => service.slug === 'monthly-program'
+);
+
+// The three cards the home page shows.
+export const HOME_SERVICE_SLUGS = ['websites', 'monthly-program', 'google-ads'];
+
+// The three plan pages that now redirect to /pricing.
+export const RETIRED_PLAN_PATHS = [
+  '/pricing/starter',
+  '/pricing/growth',
+  '/pricing/pro',
+];
 
 export const TERMS = {
-  setupFee: '$300–$500 one-time setup — optional',
-  contract: 'Month-to-month. No long-term lock-in on any plan.',
-  custom:
-    'Websites, SEO & custom software are custom-quoted and scoped per project.',
+  contract: 'Month to month. Cancel any time.',
+  payment:
+    'Pay half on the 1st and half on the 15th, or the whole month on the 1st.',
+  custom: 'Custom apps and trackers are quoted per project.',
+  promise:
+    'We do not promise search rankings or a set number of calls. Local results build over months.',
 };
 
 export const PHONE = {
@@ -70,16 +129,17 @@ export const HUB_FAQS = [
   {
     question: 'Is there a contract?',
     answer:
-      "No. Every plan is month-to-month. Stay because it's working, not because you signed something.",
+      "No. Monthly work is month to month. Stay because it's working, not because you signed something.",
   },
   {
-    question: "What's the setup fee for?",
+    question: 'How do I pay?',
     answer:
-      'An optional one-time $300–$500 onboarding covers account audits, profile cleanup, brand setup, and building your first content calendar. The amount depends on how much needs fixing.',
+      'Websites are half to start and half at launch. A Monthly Program is half on the 1st and half on the 15th, or the whole month on the 1st.',
   },
   {
-    question: 'Can I switch plans?',
-    answer: 'Yes. Move up or down at the start of any month.',
+    question: 'Can I start with just a website?',
+    answer:
+      'Yes. Take the website, the Monthly Program, or both, and add the other later.',
   },
   {
     question: 'What is Nexus?',
@@ -92,9 +152,8 @@ export const HUB_FAQS = [
       "We're based in Tampa and work with businesses nationally. One of our clients is a contractor in Connecticut.",
   },
   {
-    question: 'What about websites or custom software?',
-    answer:
-      'Those are quoted per project. See Custom Web Design or Custom App Development.',
+    question: 'What about custom software?',
+    answer: 'Quoted per project. See Custom App Development.',
   },
 ];
 
@@ -104,19 +163,4 @@ export function formatPrice(price) {
     currency: 'USD',
     minimumFractionDigits: 0,
   }).format(price);
-}
-
-export function formatSetupFeeRange() {
-  return `${formatPrice(SETUP_FEE.min)}–${formatPrice(SETUP_FEE.max)}`;
-}
-
-export function getTierBySlug(slug) {
-  return TIERS.find((tier) => tier.slug === slug) || null;
-}
-
-/** Desktop order: Starter / Growth / Pro. Mobile visual order handled in CSS. */
-export function getTierOrderClass(slug) {
-  if (slug === 'starter') return 'order-2 md:order-1';
-  if (slug === 'growth') return 'order-1 md:order-2';
-  return 'order-3 md:order-3';
 }

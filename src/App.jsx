@@ -24,7 +24,6 @@ import CaseStudy from './pages/CaseStudy';
 import Nexus from './pages/Nexus';
 import NightSync from './pages/NightSync';
 import Pricing from './pages/Pricing';
-import PricingTier from './pages/PricingTier';
 import NotFound from './pages/NotFound';
 
 function App() {
@@ -40,7 +39,8 @@ function App() {
           <Route path="/portfolio" element={<Portfolio />} />
           <Route path="/services" element={<Services />} />
           <Route path="/pricing" element={<Pricing />} />
-          <Route path="/pricing/:slug" element={<PricingTier />} />
+          {/* The three plan pages are retired; public/_redirects sends them here too */}
+          <Route path="/pricing/:slug" element={<Navigate to="/pricing" replace />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/nexus" element={<Nexus />} />
