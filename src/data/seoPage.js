@@ -3,10 +3,10 @@ import { SITE_ORIGIN, ORGANIZATION_ID } from './pricing';
 export const SEO_PATH = '/services/seo';
 
 export const SEO_TITLE =
-  'SEO in Tampa, FL for Local Service Businesses | DDS';
+  'Search Engine Optimization (SEO) in Tampa, FL | DDS';
 
 export const SEO_DESCRIPTION =
-  'Local SEO for Tampa Bay service businesses: technical fixes, Google Business work, and a plain-English monthly report. Get a free quote.';
+  'Search engine optimization for Tampa service businesses: technical fixes, Google Business Profile work, and a plain-English monthly report. Get a free quote.';
 
 export const SEO_CANONICAL = `${SITE_ORIGIN}${SEO_PATH}`;
 

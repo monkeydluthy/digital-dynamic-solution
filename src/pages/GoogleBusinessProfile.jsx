@@ -47,8 +47,8 @@ function GoogleBusinessProfile() {
               Google Business Profile Optimization for Tampa Bay Businesses
             </h1>
             <p className="text-lg md:text-xl text-white/85 mb-8 leading-relaxed max-w-2xl mx-auto">
-              When someone nearby searches for what you do, your Google profile
-              is often the first thing they see.
+              When someone nearby searches for what you do, your Google
+              Business Profile (GBP) is often the first thing they see.
             </p>
             <div className="flex justify-center">
               <Link
@@ -66,7 +66,7 @@ function GoogleBusinessProfile() {
       <section className="bg-white py-14 md:py-16">
         <div className="container mx-auto px-4 max-w-6xl">
           <h2 className="text-2xl md:text-3xl font-bold text-ink mb-8 text-center">
-            What we set up and optimize
+            GBP optimization services for Tampa businesses
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {GBP_FEATURES.map((item) => (
