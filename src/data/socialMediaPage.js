@@ -1,9 +1,8 @@
 import {
-  TIERS,
+  MONTHLY_PROGRAM,
   SITE_ORIGIN,
   ORGANIZATION_ID,
   formatPrice,
-  formatSetupFeeRange,
 } from './pricing';
 
 export const SOCIAL_MEDIA_PATH = '/social-media';
@@ -11,7 +10,7 @@ export const SOCIAL_MEDIA_PATH = '/social-media';
 export const SOCIAL_MEDIA_TITLE =
   'Social Media Management Service | Tampa Bay & Nationwide | DDS';
 
-export const SOCIAL_MEDIA_DESCRIPTION = `Done-for-you social media management service for local businesses and contractors. Content, scheduling, Google Business, and local reach. From ${formatPrice(TIERS[0].price)}/mo, month-to-month.`;
+export const SOCIAL_MEDIA_DESCRIPTION = `Done-for-you social media management service for local businesses and contractors. Content, scheduling, Google Business, and local reach. From ${formatPrice(MONTHLY_PROGRAM.price)}/mo, month-to-month.`;
 
 export const SOCIAL_MEDIA_CANONICAL = `${SITE_ORIGIN}${SOCIAL_MEDIA_PATH}`;
 
@@ -23,7 +22,8 @@ export const SOCIAL_MEDIA_FAQS = [
   },
   {
     question: 'How much does social media management cost?',
-    answer: `Our plans are ${formatPrice(TIERS[0].price)}/mo (${TIERS[0].name}), ${formatPrice(TIERS[1].price)}/mo (${TIERS[1].name}), and ${formatPrice(TIERS[2].price)}/mo (${TIERS[2].name}), all month-to-month. There's an optional one-time setup fee of ${formatSetupFeeRange()}.`,
+    answer:
+      'The Monthly Program starts at $400 a month and includes one growth item, such as regular social media posts. A second adds $150 a month.',
   },
   {
     question: 'Do I have to sign a contract?',
@@ -32,7 +32,7 @@ export const SOCIAL_MEDIA_FAQS = [
   {
     question: 'Which platforms do you manage?',
     answer:
-      'Facebook, Instagram, and Google Business Profile on every plan. Growth and Pro extend to more platforms and add local Facebook group distribution.',
+      'We post on the platforms that work best for your market, and keep your Google Business Profile active.',
   },
   {
     question: 'Do I need to provide photos?',
@@ -69,19 +69,21 @@ export function buildSocialMediaJsonLd() {
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
           name: 'Social Media Management Service',
-          itemListElement: TIERS.map((tier) => ({
-            '@type': 'Offer',
-            name: tier.name,
-            price: String(tier.price),
-            priceCurrency: 'USD',
-            priceSpecification: {
-              '@type': 'UnitPriceSpecification',
-              price: String(tier.price),
+          itemListElement: [
+            {
+              '@type': 'Offer',
+              name: MONTHLY_PROGRAM.name,
+              price: String(MONTHLY_PROGRAM.price),
               priceCurrency: 'USD',
-              unitText: 'MONTH',
+              priceSpecification: {
+                '@type': 'UnitPriceSpecification',
+                price: String(MONTHLY_PROGRAM.price),
+                priceCurrency: 'USD',
+                unitText: 'MONTH',
+              },
+              url: `${SITE_ORIGIN}/pricing`,
             },
-            url: `${SITE_ORIGIN}/pricing/${tier.slug}`,
-          })),
+          ],
         },
       },
       {

@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import companyLogo from '../assets/images/brand/dds-monogram-color-on-white.jpg';
-import PricingTierCard from '../components/PricingTierCard';
-import { TIERS, getTierOrderClass } from '../data/pricing';
+import PricingServiceCard from '../components/PricingServiceCard';
+import { SERVICES, HOME_SERVICE_SLUGS } from '../data/pricing';
 
 const proofStats = [
   {
@@ -169,24 +169,23 @@ function Home() {
             Straightforward pricing. No &quot;contact us for a quote.&quot;
           </h2>
           <p className="text-xl text-center text-body mb-12 max-w-2xl mx-auto">
-            Three done-for-you social media plans, all month-to-month.
+            Websites from $750. A Monthly Program from $400 a month. Month to
+            month.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 max-w-5xl mx-auto">
-            {TIERS.map((tier) => (
-              <PricingTierCard
-                key={tier.slug}
-                tier={tier}
-                compact
-                className={getTierOrderClass(tier.slug)}
-              />
-            ))}
+            {HOME_SERVICE_SLUGS.map((slug) => {
+              const service = SERVICES.find((item) => item.slug === slug);
+              return (
+                <PricingServiceCard key={slug} service={service} compact />
+              );
+            })}
           </div>
           <p className="text-center mt-10">
             <Link
               to="/pricing"
               className="text-primary-600 font-semibold text-lg hover:text-primary-500"
             >
-              Compare all plans →
+              See all pricing →
             </Link>
           </p>
         </div>

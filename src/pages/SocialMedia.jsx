@@ -2,14 +2,8 @@ import { Link } from 'react-router-dom';
 import JsonLd from '../components/JsonLd';
 import PricingCta from '../components/PricingCta';
 import PricingFaq from '../components/PricingFaq';
-import PricingTierCard from '../components/PricingTierCard';
-import {
-  TIERS,
-  PHONE,
-  formatPrice,
-  formatSetupFeeRange,
-  getTierOrderClass,
-} from '../data/pricing';
+import PricingServiceCard from '../components/PricingServiceCard';
+import { MONTHLY_PROGRAM, PHONE, formatPrice } from '../data/pricing';
 import {
   SOCIAL_MEDIA_FAQS,
   buildSocialMediaJsonLd,
@@ -51,10 +45,6 @@ const included = [
     body: 'Fresh posts, photos, and updates on the profile that shows up when people search for you on Google and Maps.',
   },
   {
-    title: 'Local Facebook group distribution',
-    body: 'Your work shared in the community groups where neighbors ask for recommendations. (Growth and Pro plans.)',
-  },
-  {
     title: 'Reporting you can read',
     body: "A plain-English monthly report on what went out, what worked, and what's next.",
   },
@@ -67,7 +57,7 @@ const steps = [
   },
   {
     title: 'Setup.',
-    body: `Profiles are audited and cleaned up, branding is set, and your first content calendar is built. Optional one-time setup fee of ${formatSetupFeeRange()}.`,
+    body: 'Profiles are audited and cleaned up, branding is set, and your first content calendar is built.',
   },
   {
     title: 'Content goes live.',
@@ -131,7 +121,7 @@ const industries = [
 ];
 
 function SocialMedia() {
-  const starterPrice = formatPrice(TIERS[0].price);
+  const starterPrice = formatPrice(MONTHLY_PROGRAM.price);
 
   return (
     <div className="min-h-screen">
@@ -406,25 +396,18 @@ function SocialMedia() {
           <h2 className="text-2xl md:text-3xl font-bold text-ink mb-8 text-center">
             Simple, public pricing
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
-            {TIERS.map((tier) => (
-              <PricingTierCard
-                key={tier.slug}
-                tier={tier}
-                compact
-                className={getTierOrderClass(tier.slug)}
-              />
-            ))}
+          <div className="max-w-xl mx-auto">
+            <PricingServiceCard service={MONTHLY_PROGRAM} />
           </div>
           <p className="text-center text-muted text-sm mt-8">
-            All plans month-to-month · optional {formatSetupFeeRange()} setup
+            Month to month. Cancel any time.
           </p>
           <p className="text-center mt-4">
             <Link
               to="/pricing"
               className="text-primary-600 font-semibold hover:text-primary-500"
             >
-              Compare all plans →
+              See all pricing →
             </Link>
           </p>
         </div>

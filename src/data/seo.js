@@ -8,8 +8,7 @@
 // that file). An entry there wins over the values below, in the browser and in the
 // built HTML alike. {} changes nothing.
 import { matchPath } from 'react-router-dom';
-import { getTierBySlug, SITE_ORIGIN, TIERS } from './pricing';
-import { PRICING_CONTENT } from './pricingContent';
+import { SITE_ORIGIN } from './pricing';
 import {
   SOCIAL_MEDIA_TITLE,
   SOCIAL_MEDIA_DESCRIPTION,
@@ -68,9 +67,9 @@ const PAGE_META = [
   },
   {
     path: '/pricing',
-    title: 'Social Media Management Pricing | Tampa Bay | DDS',
+    title: 'Pricing | Websites, Local SEO & Google Ads | DDS Tampa Bay',
     description:
-      'Transparent social media management pricing for local businesses: Starter $400, Growth $750, Pro $1,500 per month. Month-to-month, no contracts.',
+      'Starting prices from a Tampa Bay agency: websites from $750, a Monthly Program from $400 a month, Google Ads management. Month to month.',
   },
   {
     path: '/about',
@@ -169,7 +168,6 @@ export const PRERENDER_ROUTES = [
   ...PAGE_META.map((entry) => entry.path).filter(
     (path) => !REDIRECTED.includes(path)
   ),
-  ...TIERS.map((tier) => `/pricing/${tier.slug}`),
   ...Object.keys(CASE_STUDY_TITLES).map((slug) => `/case-studies/${slug}`),
 ];
 
@@ -202,23 +200,6 @@ function basePageMeta(pathname) {
         'A Tampa Bay digital marketing case study from Digital Dynamic Solution — results for a local service business.',
       canonical: `${SITE_ORIGIN}/case-studies/${slug}`,
     };
-  }
-
-  const pricingMatch = matchPath(
-    { path: '/pricing/:slug', end: true },
-    pathname
-  );
-  if (pricingMatch) {
-    const slug = pricingMatch.params.slug;
-    const tier = getTierBySlug(slug);
-    const content = PRICING_CONTENT[slug];
-    if (tier && content) {
-      return {
-        title: content.title,
-        description: content.meta,
-        canonical: `${SITE_ORIGIN}/pricing/${slug}`,
-      };
-    }
   }
 
   const page = PAGE_META.find((entry) =>

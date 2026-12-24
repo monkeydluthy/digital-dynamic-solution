@@ -179,7 +179,7 @@ function Nexus() {
         <div className="absolute inset-0 bg-gradient-to-r from-primary-600/30 via-transparent to-primary-500/20"></div>
         <div className="container mx-auto px-4 text-center relative max-w-3xl">
           <p className="text-xl md:text-2xl text-white font-medium mb-8 leading-relaxed">
-            Want the competitive edge? Ask about our Pro plan.
+            Want the competitive edge? Ask us about it.
           </p>
           <div className="flex flex-wrap gap-4 justify-center">
             <a

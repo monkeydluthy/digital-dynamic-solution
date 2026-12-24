@@ -2,6 +2,10 @@
 /web-design-seo   /services/web-design  301
 /seo              /services/seo  301
 /consulting       /app-development  301
+# The three plan pages retired Dec 24 2026 (pricing is by service now)
+/pricing/starter  /pricing  301
+/pricing/growth   /pricing  301
+/pricing/pro      /pricing  301
 # Four thin service pages removed Dec 5 2026; each old address goes to the service it was part of
 /logo-design         /services/web-design  301
 /internet-marketing  /services/seo  301
