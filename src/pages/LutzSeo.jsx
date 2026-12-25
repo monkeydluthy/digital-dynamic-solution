@@ -176,7 +176,7 @@ function LutzSeo() {
           <p className="text-body text-lg leading-relaxed mt-10 text-center">
             More on how the work is done:{' '}
             <Link to="/services/seo" className={linkClass}>
-              search engine optimization for Tampa Bay businesses
+              Search engine optimization for Tampa Bay businesses
             </Link>
             .
           </p>
