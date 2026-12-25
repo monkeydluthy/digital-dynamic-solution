@@ -38,7 +38,7 @@ function ContactInfo({ icon, title, content, link }) {
         {icon}
       </div>
       <div>
-        <h3 className="text-lg font-semibold text-ink mb-2">{title}</h3>
+        <h2 className="text-lg font-semibold text-ink mb-2">{title}</h2>
         {link ? (
           <a
             href={link}
@@ -174,9 +174,9 @@ function Contact() {
                 viewport={{ once: true }}
                 transition={{ duration: 0.6 }}
               >
-                <h3 className="text-2xl font-bold text-ink mb-6 text-center">
+                <h2 className="text-2xl font-bold text-ink mb-6 text-center">
                   Send a Message
-                </h3>
+                </h2>
                 <form
                   ref={form}
                   className="space-y-4 md:space-y-6"

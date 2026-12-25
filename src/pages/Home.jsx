@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import companyLogo from '../assets/images/brand/dds-monogram-color-on-white.jpg';
 import PricingServiceCard from '../components/PricingServiceCard';
 import { SERVICES, HOME_SERVICE_SLUGS } from '../data/pricing';
+import Icon from '../components/Icon';
 
 const proofStats = [
   {
@@ -24,7 +25,7 @@ const coreServices = [
     title: 'Social Media Management',
     description:
       'Stay consistent, grow your following, and turn attention into booked jobs for your local business.',
-    icon: 'fa-share-nodes',
+    icon: 'share-nodes',
     link: '/social-media',
     cta: 'Explore social media management',
     ariaLabel: 'Social media management service',
@@ -33,7 +34,7 @@ const coreServices = [
     title: 'Web Design & SEO',
     description:
       'A site that looks sharp, ranks locally, and turns searchers into calls — built for contractors and service businesses.',
-    icon: 'fa-laptop-code',
+    icon: 'laptop-code',
     link: '/services/web-design',
     cta: 'Explore custom web design',
     ariaLabel: 'Custom web design in Tampa',
@@ -42,7 +43,7 @@ const coreServices = [
     title: 'Custom App Development',
     description:
       'Purpose-built tools and apps that streamline how you run and grow — from lead capture to day-to-day operations.',
-    icon: 'fa-mobile-screen-button',
+    icon: 'mobile-screen-button',
     link: '/app-development',
   },
 ];
@@ -139,10 +140,7 @@ function Home() {
               >
                 <div className="mb-6 flex justify-center">
                   <div className="flex h-20 w-20 items-center justify-center rounded-full bg-mint text-primary-500 group-hover:bg-primary-500 group-hover:text-white transition-all duration-300">
-                    <i
-                      className={`fa-solid ${service.icon} text-3xl`}
-                      aria-hidden="true"
-                    ></i>
+                    <Icon name={service.icon} className="text-3xl" />
                   </div>
                 </div>
                 <h3 className="text-2xl font-bold mb-4 text-ink">

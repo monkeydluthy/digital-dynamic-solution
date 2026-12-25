@@ -74,7 +74,7 @@ function Pricing() {
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 max-w-5xl mx-auto">
             {SERVICES.map((service) => (
-              <PricingServiceCard key={service.slug} service={service} />
+              <PricingServiceCard key={service.slug} service={service} heading="h2" />
             ))}
           </div>
           <p className="text-center text-body mt-8">

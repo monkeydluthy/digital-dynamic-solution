@@ -71,7 +71,7 @@ function PortfolioCard({
         )}
       </div>
       <div className="p-6 flex flex-col flex-grow">
-        <h3 className="text-xl font-bold text-ink mb-3">{title}</h3>
+        <h2 className="text-xl font-bold text-ink mb-3">{title}</h2>
         {tags?.length > 0 && (
           <div className="flex flex-wrap gap-2 mb-3">
             {tags.map((tag) => (

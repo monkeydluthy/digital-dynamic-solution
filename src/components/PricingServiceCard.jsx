@@ -18,8 +18,15 @@ function Lines({ lines }) {
   );
 }
 
-/** One service with its price. `compact` is the short card the home page shows. */
-function PricingServiceCard({ service, compact = false, className = '' }) {
+/** One service with its price. `compact` is the short card the home page shows.
+ *  `heading` is the card title's level: h3 under a section heading, h2 where the
+ *  cards come straight after the page's h1 (the pricing page). */
+function PricingServiceCard({
+  service,
+  compact = false,
+  className = '',
+  heading: Heading = 'h3',
+}) {
   return (
     <div
       className={`relative flex flex-col h-full rounded-xl bg-white p-6 md:p-8 border ${
@@ -29,7 +36,7 @@ function PricingServiceCard({ service, compact = false, className = '' }) {
       } ${className}`}
     >
       <div className="mb-4">
-        <h3 className="text-2xl font-bold text-ink">{service.name}</h3>
+        <Heading className="text-2xl font-bold text-ink">{service.name}</Heading>
         <p className="mt-3 flex items-baseline gap-1">
           {service.from && (
             <span className="text-muted font-medium">from</span>
