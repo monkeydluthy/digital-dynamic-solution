@@ -22,9 +22,10 @@
 }
 
 @layer components {
-  /* One teal button style sitewide */
+  /* One teal button style sitewide. primary-600 under white text is 4.8:1
+     (primary-500 was 3.7:1, under the 4.5:1 that small text needs). */
   .btn-teal {
-    @apply inline-block bg-primary-500 text-white px-8 py-3 rounded-lg font-semibold shadow-md transition-all duration-300 hover:bg-primary-600 hover:shadow-lg;
+    @apply inline-block bg-primary-600 text-white px-8 py-3 rounded-lg font-semibold shadow-md transition-all duration-300 hover:bg-primary-700 hover:shadow-lg;
   }
 
   .btn-teal-outline {

@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import logo from '../assets/images/brand/dds-monogram-color-on-dark.png';
+import Icon from './Icon';
 
 function Footer() {
   return (
@@ -38,7 +39,7 @@ function Footer() {
                 className="text-gray-400 hover:text-primary-400 transition-colors"
                 aria-label="Facebook"
               >
-                <i className="fab fa-facebook-f"></i>
+                <Icon name="facebook-f" />
               </a>
               <a
                 href="https://x.com/Monkey_D_Luthy"
@@ -47,7 +48,7 @@ function Footer() {
                 className="text-gray-400 hover:text-primary-400 transition-colors"
                 aria-label="X"
               >
-                <i className="fab fa-twitter"></i>
+                <Icon name="twitter" />
               </a>
               <a
                 href="https://www.linkedin.com/company/digital-dynamic-solution-llc"
@@ -56,7 +57,7 @@ function Footer() {
                 className="text-gray-400 hover:text-primary-400 transition-colors"
                 aria-label="LinkedIn"
               >
-                <i className="fab fa-linkedin-in"></i>
+                <Icon name="linkedin-in" />
               </a>
               <a
                 href="https://www.instagram.com/monkeyd_luthy/"
@@ -65,7 +66,7 @@ function Footer() {
                 className="text-gray-400 hover:text-primary-400 transition-colors"
                 aria-label="Instagram"
               >
-                <i className="fab fa-instagram"></i>
+                <Icon name="instagram" />
               </a>
               <a
                 href="https://www.youtube.com/channel/UClGRGq5lO-3DQuhQsd4us8g"
@@ -74,7 +75,7 @@ function Footer() {
                 className="text-gray-400 hover:text-primary-400 transition-colors"
                 aria-label="YouTube"
               >
-                <i className="fab fa-youtube"></i>
+                <Icon name="youtube" />
               </a>
               <a
                 href="https://www.pinterest.com/MonkeyD_Luthy/"
@@ -83,7 +84,7 @@ function Footer() {
                 className="text-gray-400 hover:text-primary-400 transition-colors"
                 aria-label="Pinterest"
               >
-                <i className="fab fa-pinterest"></i>
+                <Icon name="pinterest" />
               </a>
               <a
                 href="https://www.tumblr.com/blog/monkeydluthy"
@@ -92,13 +93,13 @@ function Footer() {
                 className="text-gray-400 hover:text-primary-400 transition-colors"
                 aria-label="Tumblr"
               >
-                <i className="fab fa-tumblr"></i>
+                <Icon name="tumblr" />
               </a>
             </div>
           </div>
 
           <div className="hidden md:block">
-            <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
+            <h3 className="text-lg font-semibold mb-4">Quick Links</h3>
             <ul className="space-y-2">
               <li>
                 <Link
@@ -152,7 +153,7 @@ function Footer() {
           </div>
 
           <div className="hidden md:block">
-            <h4 className="text-lg font-semibold mb-4">Core Lines</h4>
+            <h3 className="text-lg font-semibold mb-4">Core Lines</h3>
             <ul className="space-y-2">
               <li>
                 <Link
@@ -190,7 +191,7 @@ function Footer() {
           </div>
 
           <div className="text-center md:text-left">
-            <h4 className="text-lg font-semibold mb-4">Contact</h4>
+            <h3 className="text-lg font-semibold mb-4">Contact</h3>
             <ul className="space-y-2 text-gray-400">
               <li>Tampa, FL</li>
               <li>

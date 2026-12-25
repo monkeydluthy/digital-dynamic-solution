@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
+import Icon from '../components/Icon';
 
 const fadeInUp = {
   initial: { opacity: 0, y: 60 },
@@ -20,7 +21,7 @@ const coreServices = [
     title: 'Social Media Management',
     description:
       'Stay consistent, grow your following, and turn attention into booked jobs for your local business.',
-    icon: 'fa-share-nodes',
+    icon: 'share-nodes',
     link: '/social-media',
     subItems: [
       { title: 'Social Media Integration', link: '/social-media' },
@@ -30,7 +31,7 @@ const coreServices = [
     title: 'Web Design & SEO',
     description:
       'A site that looks sharp, ranks locally, and turns searchers into calls — built for contractors and service businesses.',
-    icon: 'fa-laptop-code',
+    icon: 'laptop-code',
     link: '/services/web-design',
     subItems: [
       { title: 'Custom Web Design', link: '/services/web-design' },
@@ -46,7 +47,7 @@ const coreServices = [
     title: 'Custom App Development',
     description:
       'Purpose-built tools and apps that streamline how you run and grow — from lead capture to day-to-day operations.',
-    icon: 'fa-mobile-screen-button',
+    icon: 'mobile-screen-button',
     link: '/app-development',
     subItems: [],
   },
@@ -60,7 +61,7 @@ function CoreServiceCard({ title, description, icon, link }) {
     >
       <div className="mb-6 flex justify-center">
         <div className="flex h-20 w-20 items-center justify-center rounded-full bg-mint text-primary-500 group-hover:bg-primary-500 group-hover:text-white transition-all duration-300">
-          <i className={`fa-solid ${icon} text-3xl`} aria-hidden="true"></i>
+          <Icon name={icon} className="text-3xl" />
         </div>
       </div>
       <h3 className="text-2xl font-bold mb-4 text-ink">{title}</h3>
@@ -159,10 +160,7 @@ function Services() {
               >
                 <div className="flex items-center gap-3 mb-4">
                   <div className="flex h-10 w-10 items-center justify-center rounded-full bg-mint text-primary-500 shrink-0">
-                    <i
-                      className={`fa-solid ${service.icon} text-sm`}
-                      aria-hidden="true"
-                    ></i>
+                    <Icon name={service.icon} className="text-sm" />
                   </div>
                   <h3 className="text-lg font-semibold text-ink leading-snug">
                     {service.title}
