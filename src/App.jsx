@@ -18,6 +18,7 @@ import WebDesign from './pages/WebDesign';
 import Consulting from './pages/Consulting';
 import SocialMedia from './pages/SocialMedia';
 import SEO from './pages/SEO';
+import LutzSeo from './pages/LutzSeo';
 import GoogleBusinessProfile from './pages/GoogleBusinessProfile';
 import WebsiteMaintenance from './pages/WebsiteMaintenance';
 import CaseStudy from './pages/CaseStudy';
@@ -68,6 +69,7 @@ function App() {
           <Route path="/app-development" element={<Consulting />} />
           <Route path="/social-media" element={<SocialMedia />} />
           <Route path="/services/seo" element={<SEO />} />
+          <Route path="/lutz-seo" element={<LutzSeo />} />
           <Route
             path="/services/google-business-profile"
             element={<GoogleBusinessProfile />}

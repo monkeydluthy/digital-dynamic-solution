@@ -16,6 +16,7 @@ import {
 import { WEB_DESIGN_TITLE, WEB_DESIGN_DESCRIPTION } from './webDesignPage';
 import { SEO_TITLE, SEO_DESCRIPTION } from './seoPage';
 import { GBP_TITLE, GBP_DESCRIPTION } from './gbpPage';
+import { LUTZ_PATH, LUTZ_TITLE, LUTZ_DESCRIPTION } from './lutzPage';
 import titleOverrides from '../../seo/titles.json';
 
 export { SITE_ORIGIN };
@@ -134,6 +135,11 @@ const PAGE_META = [
     title: SEO_TITLE,
     description: SEO_DESCRIPTION,
     canonicalPath: '/services/seo',
+  },
+  {
+    path: LUTZ_PATH,
+    title: LUTZ_TITLE,
+    description: LUTZ_DESCRIPTION,
   },
   {
     path: '/services/google-business-profile',
