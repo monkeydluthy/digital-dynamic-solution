@@ -32,11 +32,14 @@ function PricingFaq({ items, heading = 'FAQ' }) {
                   +
                 </span>
               </button>
-              {isOpen && (
-                <div className="px-5 pb-4 text-body leading-relaxed border-t border-primary-100 pt-3">
-                  {item.answer}
-                </div>
-              )}
+              {/* Always in the page, hidden until opened, so the answers are in
+                  the HTML a search engine reads and not only after a click. */}
+              <div
+                hidden={!isOpen}
+                className="px-5 pb-4 text-body leading-relaxed border-t border-primary-100 pt-3"
+              >
+                {item.answer}
+              </div>
             </div>
           );
         })}

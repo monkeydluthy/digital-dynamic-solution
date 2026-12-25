@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import JsonLd from '../components/JsonLd';
 import PricingCta from '../components/PricingCta';
+import PricingFaq from '../components/PricingFaq';
 import { PHONE, MONTHLY_PROGRAM, formatPrice } from '../data/pricing';
 import {
   LUTZ_FAQS,
@@ -171,22 +172,8 @@ function LutzSeo() {
 
       <section className="bg-white py-14 md:py-16">
         <div className="container mx-auto px-4 max-w-3xl">
-          <h2 className="text-2xl md:text-3xl font-bold text-ink mb-8">
-            Questions Lutz owners ask
-          </h2>
-          <dl className="space-y-6">
-            {LUTZ_FAQS.map((faq) => (
-              <div key={faq.question}>
-                <dt className="text-lg font-bold text-ink mb-2">
-                  {faq.question}
-                </dt>
-                <dd className="text-body text-lg leading-relaxed">
-                  {faq.answer}
-                </dd>
-              </div>
-            ))}
-          </dl>
-          <p className="text-body text-lg leading-relaxed mt-10">
+          <PricingFaq items={LUTZ_FAQS} heading="Questions Lutz owners ask" />
+          <p className="text-body text-lg leading-relaxed mt-10 text-center">
             More on how the work is done:{' '}
             <Link to="/services/seo" className={linkClass}>
               search engine optimization for Tampa Bay businesses
