@@ -7,7 +7,7 @@ export const GBP_TITLE =
   'Google Business Profile Optimization in Tampa, FL | DDS';
 
 export const GBP_DESCRIPTION =
-  'We set up and optimize Google Business Profiles for Tampa Bay service businesses: categories, services, photos, reviews and accurate listings. Ask for a free look at yours.';
+  'We set up and optimize Google Business Profiles for Tampa Bay service businesses: categories, services, photos, reviews and listings. Ask for a free look.';
 
 export const GBP_CANONICAL = `${SITE_ORIGIN}${GBP_PATH}`;
 

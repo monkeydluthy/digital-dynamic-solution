@@ -24,7 +24,7 @@ export { SITE_ORIGIN };
 export const OG_IMAGE = `${SITE_ORIGIN}/icons/og-image.png`;
 
 export const DEFAULT_TITLE =
-  'DDS – Tampa Bay Digital Marketing for Local Service Businesses';
+  'Tampa Bay Digital Marketing for Local Businesses | DDS';
 
 export const NOT_FOUND_TITLE = 'Page Not Found | DDS';
 
@@ -33,13 +33,13 @@ export const DEFAULT_DESCRIPTION =
 
 const CASE_STUDY_TITLES = {
   'signature-tree':
-    'DDS – Signature Tree & Home | Tampa Bay Digital Marketing Case Study',
+    'Signature Tree & Home Case Study | Social Media | DDS',
   'ma-stump-grinding':
-    'DDS – M&A Stump Grinding | Tampa Bay Digital Marketing Case Study',
+    'M&A Stump Grinding Case Study | Google Reviews & SEO | DDS',
   'all-structure':
-    'DDS – All Structure Maintenance | Tampa Bay Digital Marketing Case Study',
+    'All Structure Maintenance Case Study | Web Design | DDS',
   lyfestyle:
-    'DDS – Lyfestyle Tattoos | Tampa Bay Digital Marketing Case Study',
+    'Lyfestyle Tattoos Case Study | Social Media | DDS',
 };
 
 // One description per case study, each from facts stated on that page.
@@ -62,7 +62,7 @@ const PAGE_META = [
   },
   {
     path: '/services',
-    title: 'DDS – Tampa Bay Digital Marketing Services for Local Businesses',
+    title: 'Digital Marketing Services in Tampa Bay | DDS',
     description:
       'Social media, web design & SEO, and custom apps for Tampa Bay local service businesses — month-to-month, with tracked results.',
   },
@@ -74,19 +74,19 @@ const PAGE_META = [
   },
   {
     path: '/about',
-    title: 'DDS – Tampa Bay Digital Marketing Agency for Local Service Businesses',
+    title: 'About DDS | Tampa Bay Digital Marketing Agency',
     description:
       'Digital Dynamic Solution is a Tampa Bay digital marketing agency helping local service businesses get found, followed, and booked.',
   },
   {
     path: '/contact',
-    title: 'DDS – Contact Tampa Bay Digital Marketing for Local Service Businesses',
+    title: 'Contact DDS | Tampa Bay Digital Marketing',
     description:
       'Talk with DDS about Tampa Bay digital marketing for your local service business — call or text 813.997.0321.',
   },
   {
     path: '/portfolio',
-    title: 'DDS – Tampa Bay Digital Marketing Portfolio for Local Service Businesses',
+    title: 'Our Work | Tampa Bay Digital Marketing Portfolio | DDS',
     description:
       'Real Tampa Bay digital marketing work for local service businesses, contractors, and custom products.',
   },
@@ -107,7 +107,7 @@ const PAGE_META = [
   },
   {
     path: '/consulting',
-    title: 'DDS – Tampa Bay Custom App Development for Local Service Businesses',
+    title: 'Custom App Development in Tampa Bay | DDS',
     description:
       'Custom web apps, SaaS, and automation for Tampa Bay local service businesses — from first wireframe to launched product.',
     // Same page as /app-development (the address the site links to and the sitemap
@@ -116,7 +116,7 @@ const PAGE_META = [
   },
   {
     path: '/app-development',
-    title: 'DDS – Tampa Bay Custom App Development for Local Service Businesses',
+    title: 'Custom App Development in Tampa Bay | DDS',
     description:
       'Custom web apps, SaaS, and automation for Tampa Bay local service businesses — from first wireframe to launched product.',
   },
@@ -148,7 +148,7 @@ const PAGE_META = [
   },
   {
     path: '/website-maintenance',
-    title: 'DDS – Tampa Bay Website Maintenance for Local Service Businesses',
+    title: 'Website Maintenance in Tampa Bay | DDS',
     description:
       'Website monitoring, updates, backups, and support for Tampa Bay local service businesses.',
   },
@@ -200,7 +200,7 @@ function basePageMeta(pathname) {
     return {
       title:
         CASE_STUDY_TITLES[slug] ||
-        'DDS – Tampa Bay Digital Marketing Case Study',
+        'Tampa Bay Digital Marketing Case Study | DDS',
       description:
         CASE_STUDY_DESCRIPTIONS[slug] ||
         'A Tampa Bay digital marketing case study from Digital Dynamic Solution — results for a local service business.',

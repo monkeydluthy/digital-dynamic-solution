@@ -8,9 +8,9 @@ import {
 export const SOCIAL_MEDIA_PATH = '/social-media';
 
 export const SOCIAL_MEDIA_TITLE =
-  'Social Media Management Service | Tampa Bay & Nationwide | DDS';
+  'Social Media Management | Tampa Bay & Nationwide | DDS';
 
-export const SOCIAL_MEDIA_DESCRIPTION = `Done-for-you social media management service for local businesses and contractors. Content, scheduling, Google Business, and local reach. From ${formatPrice(MONTHLY_PROGRAM.price)}/mo, month-to-month.`;
+export const SOCIAL_MEDIA_DESCRIPTION = `Done-for-you social media management for local businesses and contractors: content, scheduling, Google Business and local reach. From ${formatPrice(MONTHLY_PROGRAM.price)}/mo, month to month.`;
 
 export const SOCIAL_MEDIA_CANONICAL = `${SITE_ORIGIN}${SOCIAL_MEDIA_PATH}`;
 
