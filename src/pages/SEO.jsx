@@ -234,7 +234,14 @@ function SEO() {
           </h2>
           <p className="text-body text-lg leading-relaxed max-w-3xl mx-auto text-center mb-8">
             We work with local businesses that live on calls and bookings from
-            nearby customers.
+            nearby customers. Our address is in Lutz:{' '}
+            <Link
+              to="/lutz-seo"
+              className="text-primary-600 font-semibold hover:text-primary-500"
+            >
+              SEO for Lutz businesses
+            </Link>
+            .
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             {SEO_INDUSTRIES.map((item) => {
