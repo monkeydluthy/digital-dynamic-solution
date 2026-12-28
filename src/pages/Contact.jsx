@@ -1,6 +1,5 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { motion } from 'framer-motion';
 
 const CONTACT_EMAIL = 'luthdigitalconsult@gmail.com';
 
@@ -8,31 +7,10 @@ const CONTACT_EMAIL = 'luthdigitalconsult@gmail.com';
 const GOOGLE_CHECK_REF = 'google-check';
 const GOOGLE_CHECK_MESSAGE = 'Free Google profile look. Business name: / Link:';
 
-const fadeInUp = {
-  initial: { opacity: 0, y: 60 },
-  animate: { opacity: 1, y: 0, transition: { duration: 0.6 } },
-};
-
-const staggerContainer = {
-  animate: {
-    transition: {
-      staggerChildren: 0.1,
-    },
-  },
-};
-
-const cardAnimation = {
-  initial: { opacity: 0, y: 20 },
-  animate: { opacity: 1, y: 0, transition: { duration: 0.5 } },
-  hover: { y: -5, transition: { duration: 0.2 } },
-};
-
 function ContactInfo({ icon, title, content, link }) {
   return (
-    <motion.div
-      className="bg-card rounded-xl shadow-lg p-6 flex items-start space-x-4 border border-primary-100 hover:shadow-2xl transition-shadow"
-      variants={cardAnimation}
-      whileHover="hover"
+    <div
+      className="bg-card rounded-xl shadow-lg p-6 flex items-start space-x-4 border border-primary-100 hover:shadow-2xl transition-all duration-200 hover:-translate-y-1"
     >
       <div className="text-primary-500 text-2xl" aria-hidden="true">
         {icon}
@@ -51,7 +29,7 @@ function ContactInfo({ icon, title, content, link }) {
           <p className="text-body">{content}</p>
         )}
       </div>
-    </motion.div>
+    </div>
   );
 }
 
@@ -129,26 +107,21 @@ function Contact() {
         <div className="absolute inset-0 bg-gradient-to-br from-ink via-primary-900 to-primary-800 opacity-90"></div>
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary-500/20 via-transparent to-transparent"></div>
         <div className="container mx-auto px-4 relative">
-          <motion.div
+          <div
             className="max-w-3xl mx-auto text-center"
-            initial="initial"
-            animate="animate"
-            variants={staggerContainer}
           >
-            <motion.h1
-              className="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 md:mb-6 text-white"
-              variants={fadeInUp}
+            <h1
+              className="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 md:mb-6 text-white animate-fade-in-up"
             >
               Contact
-            </motion.h1>
-            <motion.p
-              className="text-lg sm:text-xl text-white/90 max-w-2xl mx-auto mb-8"
-              variants={fadeInUp}
+            </h1>
+            <p
+              className="text-lg sm:text-xl text-white/90 max-w-2xl mx-auto mb-8 animate-fade-in-up"
             >
               Tell us what you need — or call/text and we&apos;ll map the next
               step for your business.
-            </motion.p>
-            <motion.div variants={fadeInUp}>
+            </p>
+            <div className="animate-fade-in-up">
               <a
                 href="tel:+18139970321"
                 data-location="contact_hero"
@@ -156,8 +129,8 @@ function Contact() {
               >
                 Call or text 813.997.0321
               </a>
-            </motion.div>
-          </motion.div>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -167,12 +140,8 @@ function Contact() {
           <div className="max-w-6xl mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12">
               {/* Form */}
-              <motion.div
-                className="bg-card rounded-xl shadow-lg p-6 md:p-8 border border-primary-100 order-2 lg:order-1"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.6 }}
+              <div
+                className="bg-card rounded-xl shadow-lg p-6 md:p-8 border border-primary-100 order-2 lg:order-1 animate-fade-in-up"
               >
                 <h2 className="text-2xl font-bold text-ink mb-6 text-center">
                   Send a Message
@@ -263,14 +232,11 @@ function Contact() {
                     </p>
                   )}
                 </form>
-              </motion.div>
+              </div>
 
               {/* Info */}
-              <motion.div
+              <div
                 className="space-y-6 order-1 lg:order-2"
-                initial="initial"
-                animate="animate"
-                variants={staggerContainer}
               >
                 <ContactInfo
                   icon="📧"
@@ -294,7 +260,7 @@ function Contact() {
                   title="Availability"
                   content="Flexible hours — call or text anytime and we'll get back to you quickly."
                 />
-              </motion.div>
+              </div>
             </div>
           </div>
         </div>

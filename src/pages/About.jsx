@@ -1,20 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
 import anthonyPhoto from '../assets/images/brand/anthony-headshot.jpg';
-
-const fadeInUp = {
-  initial: { opacity: 0, y: 60 },
-  animate: { opacity: 1, y: 0, transition: { duration: 0.6 } },
-};
-
-const staggerContainer = {
-  animate: {
-    transition: {
-      staggerChildren: 0.1,
-    },
-  },
-};
 
 function About() {
   return (
@@ -24,38 +10,29 @@ function About() {
         <div className="absolute inset-0 bg-gradient-to-br from-ink via-primary-900 to-primary-800 opacity-90"></div>
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary-500/20 via-transparent to-transparent"></div>
         <div className="container mx-auto px-4 relative">
-          <motion.div
+          <div
             className="max-w-3xl mx-auto text-center"
-            initial="initial"
-            animate="animate"
-            variants={staggerContainer}
           >
-            <motion.h1
-              className="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 md:mb-6 text-white"
-              variants={fadeInUp}
+            <h1
+              className="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 md:mb-6 text-white animate-fade-in-up"
             >
               About
-            </motion.h1>
-            <motion.p
-              className="text-lg sm:text-xl text-white/90 max-w-2xl mx-auto"
-              variants={fadeInUp}
+            </h1>
+            <p
+              className="text-lg sm:text-xl text-white/90 max-w-2xl mx-auto animate-fade-in-up"
             >
               Digital Dynamic Solution helps local businesses and home-service
               contractors get found, followed, and booked.
-            </motion.p>
-          </motion.div>
+            </p>
+          </div>
         </div>
       </div>
 
       {/* Founder */}
       <div className="bg-gradient-to-b from-white to-mint py-16 md:py-20">
         <div className="container mx-auto px-4">
-          <motion.div
-            className="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-10 md:gap-14"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
+          <div
+            className="max-w-4xl mx-auto flex flex-col md:flex-row items-center gap-10 md:gap-14 animate-fade-in-up"
           >
             <div className="shrink-0">
               <img
@@ -79,19 +56,15 @@ function About() {
                 work.
               </p>
             </div>
-          </motion.div>
+          </div>
         </div>
       </div>
 
       {/* Story & mission */}
       <div className="bg-white py-16 border-t border-primary-100">
         <div className="container mx-auto px-4">
-          <motion.div
-            className="max-w-3xl mx-auto"
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
+          <div
+            className="max-w-3xl mx-auto animate-fade-in-up"
           >
             <h2 className="text-3xl md:text-4xl font-bold text-ink mb-6 text-center">
               Our Story &amp; Mission
@@ -109,7 +82,7 @@ function About() {
                 tracked so you know what&apos;s working.
               </p>
             </div>
-          </motion.div>
+          </div>
         </div>
       </div>
 
