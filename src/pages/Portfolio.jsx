@@ -1,6 +1,5 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
 import { FaExternalLinkAlt } from 'react-icons/fa';
 
 import tampaNaLogo from '../assets/images/tampa-na-logo-card.png';
@@ -15,24 +14,6 @@ import signatureTreeLogo from '../assets/images/signature-tree-logo.png';
 import dagesServicesLogo from '../assets/images/dages-services-logo.png';
 import tridentRoofingLogo from '../assets/images/trident-roofing-logo.png';
 
-const fadeInUp = {
-  initial: { opacity: 0, y: 60 },
-  animate: { opacity: 1, y: 0, transition: { duration: 0.6 } },
-};
-
-const staggerContainer = {
-  animate: {
-    transition: {
-      staggerChildren: 0.1,
-    },
-  },
-};
-
-const cardAnimation = {
-  initial: { opacity: 0, y: 20 },
-  animate: { opacity: 1, y: 0 },
-};
-
 function PortfolioCard({
   title,
   image,
@@ -45,10 +26,8 @@ function PortfolioCard({
   result,
 }) {
   return (
-    <motion.div
-      variants={cardAnimation}
-      whileHover={{ y: -5, transition: { duration: 0.2 } }}
-      className="h-full bg-card rounded-xl shadow-lg overflow-hidden border border-primary-100 hover:shadow-2xl transition-all duration-300 flex flex-col"
+    <div
+      className="h-full bg-card rounded-xl shadow-lg overflow-hidden border border-primary-100 hover:shadow-2xl transition-all duration-300 flex flex-col hover:-translate-y-1"
     >
       <div className="relative h-48 bg-ink">
         {emoji ? (
@@ -141,7 +120,7 @@ function PortfolioCard({
           ) : null}
         </div>
       </div>
-    </motion.div>
+    </div>
   );
 }
 
@@ -261,43 +240,35 @@ function Portfolio() {
         <div className="absolute inset-0 bg-gradient-to-br from-ink via-primary-900 to-primary-800 opacity-90"></div>
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary-500/20 via-transparent to-transparent"></div>
         <div className="container mx-auto px-4 relative">
-          <motion.div
+          <div
             className="max-w-3xl mx-auto text-center"
-            initial="initial"
-            animate="animate"
-            variants={staggerContainer}
           >
-            <motion.h1
-              className="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 md:mb-6 text-white"
-              variants={fadeInUp}
+            <h1
+              className="text-4xl sm:text-5xl md:text-6xl font-bold mb-4 md:mb-6 text-white animate-fade-in-up"
             >
               Portfolio
-            </motion.h1>
-            <motion.p
-              className="text-lg sm:text-xl text-white/90 max-w-2xl mx-auto"
-              variants={fadeInUp}
+            </h1>
+            <p
+              className="text-lg sm:text-xl text-white/90 max-w-2xl mx-auto animate-fade-in-up"
             >
               Real work for local businesses, contractors, and custom products
               — websites, social, and apps that get results.
-            </motion.p>
-          </motion.div>
+            </p>
+          </div>
         </div>
       </div>
 
       <div className="bg-gradient-to-b from-white to-mint py-12 md:py-16">
         <div className="container mx-auto px-4">
-          <motion.div
+          <div
             className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8"
-            initial="initial"
-            animate="animate"
-            variants={staggerContainer}
           >
             {portfolioItems.map((item) => (
-              <motion.div key={item.title} variants={fadeInUp}>
+              <div className="animate-fade-in-up" key={item.title}>
                 <PortfolioCard {...item} />
-              </motion.div>
+              </div>
             ))}
-          </motion.div>
+          </div>
         </div>
       </div>
 

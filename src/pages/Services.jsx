@@ -1,20 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
 import Icon from '../components/Icon';
-
-const fadeInUp = {
-  initial: { opacity: 0, y: 60 },
-  animate: { opacity: 1, y: 0, transition: { duration: 0.6 } },
-};
-
-const staggerContainer = {
-  animate: {
-    transition: {
-      staggerChildren: 0.1,
-    },
-  },
-};
 
 const coreServices = [
   {
@@ -55,9 +41,8 @@ const coreServices = [
 
 function CoreServiceCard({ title, description, icon, link }) {
   return (
-    <motion.div
+    <div
       className="bg-card rounded-xl shadow-lg p-8 text-center border border-primary-100 h-full flex flex-col hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group"
-      variants={fadeInUp}
     >
       <div className="mb-6 flex justify-center">
         <div className="flex h-20 w-20 items-center justify-center rounded-full bg-mint text-primary-500 group-hover:bg-primary-500 group-hover:text-white transition-all duration-300">
@@ -79,7 +64,7 @@ function CoreServiceCard({ title, description, icon, link }) {
       >
         Learn More
       </Link>
-    </motion.div>
+    </div>
   );
 }
 
@@ -91,27 +76,22 @@ function Services() {
         <div className="absolute inset-0 bg-gradient-to-br from-ink via-primary-900 to-primary-800 opacity-90"></div>
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-primary-500/20 via-transparent to-transparent"></div>
         <div className="container mx-auto px-4 relative">
-          <motion.div
+          <div
             className="max-w-3xl mx-auto text-center"
-            initial="initial"
-            animate="animate"
-            variants={staggerContainer}
           >
-            <motion.h1
-              className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-white"
-              variants={fadeInUp}
+            <h1
+              className="text-4xl sm:text-5xl md:text-6xl font-bold mb-6 text-white animate-fade-in-up"
             >
               Our Services
-            </motion.h1>
-            <motion.p
-              className="text-lg md:text-xl text-white/90"
-              variants={fadeInUp}
+            </h1>
+            <p
+              className="text-lg md:text-xl text-white/90 animate-fade-in-up"
             >
               Three core lines for local businesses and home-service contractors
               — plus supporting services that keep you found, followed, and
               booked.
-            </motion.p>
-          </motion.div>
+            </p>
+          </div>
         </div>
       </div>
 
@@ -127,17 +107,13 @@ function Services() {
               clients.
             </p>
           </div>
-          <motion.div
+          <div
             className="grid grid-cols-1 md:grid-cols-3 gap-8"
-            initial="initial"
-            whileInView="animate"
-            viewport={{ once: true }}
-            variants={staggerContainer}
           >
             {coreServices.map((service) => (
               <CoreServiceCard key={service.title} {...service} />
             ))}
-          </motion.div>
+          </div>
         </div>
       </div>
 
